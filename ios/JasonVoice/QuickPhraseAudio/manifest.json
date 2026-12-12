@@ -1,0 +1,82 @@
+[
+  {
+    "voice": "cedar",
+    "index": 0,
+    "text": "By the way, how are you today?",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " By the way, how are you today?",
+    "durationSeconds": 0.97
+  },
+  {
+    "voice": "cedar",
+    "index": 1,
+    "text": "Please hold while I check.",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " Please hold while I check.",
+    "durationSeconds": 1.16
+  },
+  {
+    "voice": "cedar",
+    "index": 2,
+    "text": "Thank you for your patience.",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " Thank you for your patience.",
+    "durationSeconds": 1.23
+  },
+  {
+    "voice": "cedar",
+    "index": 3,
+    "text": "Could you repeat that, please?",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " Could you repeat that, please?",
+    "durationSeconds": 1.27
+  },
+  {
+    "voice": "cedar",
+    "index": 4,
+    "text": "I'll send you the details in writing.",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " I'll send you the details in writing.",
+    "durationSeconds": 1.82
+  },
+  {
+    "voice": "marin",
+    "index": 0,
+    "text": "By the way, how are you today?",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " By the way, how are you today?",
+    "durationSeconds": 1.24
+  },
+  {
+    "voice": "marin",
+    "index": 1,
+    "text": "Please hold while I check.",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " Please hold while I check.",
+    "durationSeconds": 1.22
+  },
+  {
+    "voice": "marin",
+    "index": 2,
+    "text": "Thank you for your patience.",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " Thank you for your patience.",
+    "durationSeconds": 1.2
+  },
+  {
+    "voice": "marin",
+    "index": 3,
+    "text": "Could you repeat that, please?",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " Could you repeat that, please?",
+    "durationSeconds": 1.32
+  },
+  {
+    "voice": "marin",
+    "index": 4,
+    "text": "I'll send you the details in writing.",
+    "model": "gpt-live-1.1",
+    "verifiedTranscript": " I'll send you the details in writing.",
+    "durationSeconds": 2.03
+  }
+]

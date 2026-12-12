@@ -1,0 +1,16 @@
+node_modules/
+.build/
+.venv/
+.mlx-venv/
+.tools/
+__pycache__/
+models/
+xcuserdata/
+*.xcarchive/
+*.ipa
+*.pem
+*.key
+.env*
+pair.json
+zuzcall-family.json
+pair-zuzcall.png

@@ -1,0 +1,31 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+A00000000000000000000001 = {isa = PBXProject; buildConfigurationList = A00000000000000000000008; compatibilityVersion = "Xcode 14.0"; mainGroup = A00000000000000000000002; targets = (A00000000000000000000003,); };
+A00000000000000000000002 = {isa = PBXGroup; children = (A0000000000000000000001B,A00000000000000000000019,A00000000000000000000017,A00000000000000000000014,A00000000000000000000012,A00000000000000000000010,A0000000000000000000000E,A00000000000000000000004,A00000000000000000000005,); sourceTree = "<group>"; };
+A00000000000000000000003 = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000009; buildPhases = (A00000000000000000000006,A00000000000000000000016,); buildRules = (); dependencies = (); name = JasonVoice; productName = JasonVoice; productReference = A00000000000000000000005; productType = "com.apple.product-type.application"; };
+A00000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JasonVoice/JasonVoiceApp.swift; sourceTree = "<group>"; };
+A00000000000000000000005 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = JasonVoice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+A00000000000000000000006 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000018,A00000000000000000000013,A00000000000000000000011,A0000000000000000000000F,A00000000000000000000007,); runOnlyForDeploymentPostprocessing = 0; };
+A00000000000000000000007 = {isa = PBXBuildFile; fileRef = A00000000000000000000004; };
+A00000000000000000000008 = {isa = XCConfigurationList; buildConfigurations = (A0000000000000000000000A,A0000000000000000000000B,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+A00000000000000000000009 = {isa = XCConfigurationList; buildConfigurations = (A0000000000000000000000C,A0000000000000000000000D,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+A0000000000000000000000A = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 18.2;}; name = Debug; };
+A0000000000000000000000B = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 18.2;}; name = Release; };
+A0000000000000000000000C = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; PRODUCT_BUNDLE_IDENTIFIER = com.jasonvoice.accessibility.cqc6547ak7; PRODUCT_NAME = "$(TARGET_NAME)"; INFOPLIST_FILE = JasonVoice/Info.plist; GENERATE_INFOPLIST_FILE = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0;}; name = Debug; };
+A0000000000000000000000D = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; PRODUCT_BUNDLE_IDENTIFIER = com.jasonvoice.accessibility.cqc6547ak7; PRODUCT_NAME = "$(TARGET_NAME)"; INFOPLIST_FILE = JasonVoice/Info.plist; GENERATE_INFOPLIST_FILE = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0;}; name = Release; };
+A0000000000000000000000E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JasonVoice/SpeechDelivery.swift; sourceTree = "<group>"; };
+A0000000000000000000000F = {isa = PBXBuildFile; fileRef = A0000000000000000000000E; };
+A00000000000000000000010 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JasonVoice/VoiceRelayClient.swift; sourceTree = "<group>"; };
+A00000000000000000000011 = {isa = PBXBuildFile; fileRef = A00000000000000000000010; };
+A00000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JasonVoice/WaitingPhraseGate.swift; sourceTree = "<group>"; };
+A00000000000000000000013 = {isa = PBXBuildFile; fileRef = A00000000000000000000012; };
+A00000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = folder; path = JasonVoice/QuickPhraseAudio; sourceTree = "<group>"; };
+A00000000000000000000015 = {isa = PBXBuildFile; fileRef = A00000000000000000000014; };
+A00000000000000000000016 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A0000000000000000000001C,A00000000000000000000015,A0000000000000000000001A,); runOnlyForDeploymentPostprocessing = 0; };
+A00000000000000000000017 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JasonVoice/MissionCallView.swift; sourceTree = "<group>"; };
+A00000000000000000000018 = {isa = PBXBuildFile; fileRef = A00000000000000000000017; };
+A00000000000000000000019 = {isa = PBXFileReference; lastKnownFileType = text.privacy-manifest; path = JasonVoice/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+A0000000000000000000001A = {isa = PBXBuildFile; fileRef = A00000000000000000000019; };
+A0000000000000000000001B = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = JasonVoice/Assets.xcassets; sourceTree = "<group>"; };
+A0000000000000000000001C = {isa = PBXBuildFile; fileRef = A0000000000000000000001B; };
+}; rootObject = A00000000000000000000001; }
