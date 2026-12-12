@@ -2,6 +2,12 @@
 
 Zuzcall helps people type what they want to say during a call. Family Voice runs on an Apple silicon Mac and sends the generated reply to the iPhone on the same Wi-Fi network. Zuzcall can add that reply to a compatible active call with your permission.
 
+## Get Zuzcall for iPhone
+
+[Download Zuzcall on the App Store](https://apps.apple.com/app/id6846304783) once Apple approves the app and it is released. The public listing may be unavailable until then.
+
+Family Voice needs both the iPhone app and the separate Mac companion bundle. Start the Mac companion first, then scan its QR from inside the iPhone app.
+
 ## Set up Family Voice
 
 You need an Apple silicon Mac, an iPhone running iOS 18.2 or later, and the Zuzcall iPhone app. The Mac must stay awake and both devices must be on the same Wi-Fi. FaceTime itself requires internet access.
